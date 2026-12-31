@@ -1,0 +1,1223 @@
+{
+  "profile": "tabular-data-package",
+  "name": "supermarket-food-nutrition-data",
+  "title": "Supermarket Food Nutrition Data (Munchy)",
+  "description": "Nutrition per 100g and ingredient lists for 2,473 packaged supermarket foods across 10 countries (derived from Open Food Facts and filtered by Munchy), plus an index of 476 curated supermarket food rankings across 34 countries.",
+  "version": "2026.12",
+  "homepage": "https://hellomunchy.com/data/",
+  "keywords": [
+    "food",
+    "nutrition",
+    "open-food-facts",
+    "supermarket",
+    "food-labels",
+    "ingredients",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open Food Facts",
+      "path": "https://world.openfoodfacts.org/"
+    },
+    {
+      "title": "Munchy Open Food Label Data",
+      "path": "https://hellomunchy.com/data/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Munchy (WOOSOO PTY LTD)",
+      "role": "publisher",
+      "path": "https://hellomunchy.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "all-countries",
+      "title": "All 10 countries — packaged supermarket foods",
+      "path": "data/csv/all-countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-au",
+      "title": "Australia (AU) — packaged supermarket foods",
+      "path": "data/csv/AU.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-ca",
+      "title": "Canada (CA) — packaged supermarket foods",
+      "path": "data/csv/CA.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-de",
+      "title": "Germany (DE) — packaged supermarket foods",
+      "path": "data/csv/DE.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-es",
+      "title": "Spain (ES) — packaged supermarket foods",
+      "path": "data/csv/ES.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-fr",
+      "title": "France (FR) — packaged supermarket foods",
+      "path": "data/csv/FR.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-gb",
+      "title": "United Kingdom (GB) — packaged supermarket foods",
+      "path": "data/csv/GB.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-ie",
+      "title": "Ireland (IE) — packaged supermarket foods",
+      "path": "data/csv/IE.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-it",
+      "title": "Italy (IT) — packaged supermarket foods",
+      "path": "data/csv/IT.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-nz",
+      "title": "New Zealand (NZ) — packaged supermarket foods",
+      "path": "data/csv/NZ.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "foods-us",
+      "title": "United States (US) — packaged supermarket foods",
+      "path": "data/csv/US.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code (AU, CA, DE, ES, FR, GB, IE, IT, NZ, US)."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Full country name in English."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product barcode (EAN/UPC digits, stored as string to preserve leading zeros)."
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand or retailer own-brand name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Aisle / food group identifier used by Munchy."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional sub-type within the category (may be empty)."
+          },
+          {
+            "name": "kcal",
+            "type": "number",
+            "description": "Energy per 100g (kilocalories)."
+          },
+          {
+            "name": "fat_g",
+            "type": "number",
+            "description": "Total fat per 100g (grams)."
+          },
+          {
+            "name": "sat_fat_g",
+            "type": "number",
+            "description": "Saturated fat per 100g (grams)."
+          },
+          {
+            "name": "carbs_g",
+            "type": "number",
+            "description": "Carbohydrates per 100g (grams)."
+          },
+          {
+            "name": "sugars_g",
+            "type": "number",
+            "description": "Total sugars per 100g (grams)."
+          },
+          {
+            "name": "fibre_g",
+            "type": "number",
+            "description": "Dietary fibre per 100g (grams; may be empty when omitted on the label)."
+          },
+          {
+            "name": "protein_g",
+            "type": "number",
+            "description": "Protein per 100g (grams)."
+          },
+          {
+            "name": "salt_g",
+            "type": "number",
+            "description": "Salt per 100g (grams)."
+          },
+          {
+            "name": "serving_g",
+            "type": "number",
+            "description": "Declared serving size in grams (may be empty)."
+          },
+          {
+            "name": "scans",
+            "type": "integer",
+            "description": "Number of Open Food Facts scans recorded when exported."
+          },
+          {
+            "name": "ingredients",
+            "type": "string",
+            "description": "Ingredient list text (multiple entries joined with \" | \")."
+          }
+        ]
+      }
+    },
+    {
+      "name": "rankings-index",
+      "title": "Curated supermarket food rankings index (476 pages, 34 countries)",
+      "path": "rankings/rankings-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or market name."
+          },
+          {
+            "name": "aisle",
+            "type": "string",
+            "description": "Supermarket aisle / section."
+          },
+          {
+            "name": "food",
+            "type": "string",
+            "description": "Normalized food category key."
+          },
+          {
+            "name": "short",
+            "type": "string",
+            "description": "Short ranking title."
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "Consumer question answered by the ranking."
+          },
+          {
+            "name": "answer",
+            "type": "string",
+            "description": "Concise summary of the ranking scope."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "Initial publication date (YYYY-MM-DD)."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "Most recent update date (YYYY-MM-DD)."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical URL on hellomunchy.com."
+          }
+        ]
+      }
+    }
+  ]
+}

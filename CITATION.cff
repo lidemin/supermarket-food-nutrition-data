@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite both Open Food Facts and Munchy."
+title: "Supermarket Food Nutrition Data (Munchy)"
+version: "2026.12"
+date-released: "2026-12-31"
+type: dataset
+license: ODbL-1.0
+repository-code: "https://github.com/lidemin/supermarket-food-nutrition-data"
+url: "https://hellomunchy.com/data/"
+authors:
+  - name: "Munchy (WOOSOO PTY LTD)"
+    website: "https://hellomunchy.com/"
+    email: "hello@hellomunchy.com"
+keywords:
+  - food nutrition
+  - packaged foods
+  - open food facts
+  - supermarket rankings
+  - food labels
+  - ingredients
